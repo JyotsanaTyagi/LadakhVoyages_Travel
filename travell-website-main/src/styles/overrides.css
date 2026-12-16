@@ -1,0 +1,29 @@
+/* Original font binaries were absent. Fontsource provides the same families. */
+:root {
+  --font-sans: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', Arial, sans-serif;
+  --font-serif: 'Playfair Display Variable', 'Playfair Display', Georgia, serif;
+}
+html { scroll-behavior: smooth; }
+section[id], [data-slot=card][id] { scroll-margin-top: 86px; }
+.clone-select { width: fit-content; max-width: 100%; }
+.clone-select:invalid { color: var(--muted-foreground); }
+.clone-select option { color: var(--foreground); background: var(--background); }
+.clone-lightbox { z-index: 60; }
+.clone-lightbox-image { max-height: 80vh; max-width: min(100%, 64rem); object-fit: contain; }
+@media (max-width: 1023px) {
+  .clone-whatsapp-raised { bottom: 5.5rem; }
+  .clone-back-top { bottom: 9.75rem; }
+}
+@media (min-width: 1024px) { .clone-back-top { right: 6.25rem; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.clone-gallery-dialog { position: fixed; inset: 0; margin: auto; background: transparent; border: 0; color: white; max-width: 95vw; max-height: 95vh; overflow: auto; }
+.clone-gallery-dialog::backdrop { background: rgba(0,0,0,.9); }
+.clone-gallery-close { position: absolute; right: 1.25rem; top: 1.25rem; background: rgba(0,0,0,.65); color: white; width: 42px; height: 42px; border-radius: 50%; font-size: 30px; }
+.clone-gallery-control { border-radius: 50%; border: 1px solid #aaa; width: 42px; height: 42px; font-size: 27px; }
+
+[id] { scroll-margin-top: 86px; }
+
+/* Keep the sticky service menu below the fixed header and clear of anchor targets. */
+.service-navigation { top: 56px; }
+.service-anchor[id] { scroll-margin-top: 200px; }
+@media (max-width: 639px) { .service-navigation { padding-block: 1rem; } .service-anchor[id] { scroll-margin-top: 220px; } }
